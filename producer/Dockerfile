@@ -1,8 +1,8 @@
 FROM node:22-slim AS build
 WORKDIR /app
 
-COPY package*.json ./
-RUN npm ci --omit=dev
+COPY package.json ./
+RUN npm install --omit=dev
 
 FROM node:22-slim AS runtime
 WORKDIR /app
