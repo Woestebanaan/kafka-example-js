@@ -1,0 +1,13 @@
+{
+  "name": "kafka-example-js-producer",
+  "version": "1.0.0",
+  "description": "Kafka producer with Azure Entra ID authentication",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@azure/identity": "^4.6.0",
+    "kafkajs": "^2.2.4"
+  }
+}

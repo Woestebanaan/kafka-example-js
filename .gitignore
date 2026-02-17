@@ -1,0 +1,17 @@
+## Node
+node_modules/
+npm-debug.log*
+
+## IDE
+.idea/
+.vscode/
+*.swp
+
+## Secrets and certificates
+*.pem
+*.pfx
+*.key
+
+## OS
+.DS_Store
+Thumbs.db
